@@ -6,7 +6,7 @@ One prompt framework.
 Four proven visual styles.  
 Designed for health education, patient communication, and medical content creation.
 
-![Structured Infographic Example](examples/assets/structured-infographic-example.png)
+![Core Style Preview](examples/assets/core-style-preview.png)
 
 ---
 
@@ -86,6 +86,10 @@ More communication.
 ---
 
 ## Example
+
+### Core Style Preview
+
+![Core Style Preview](examples/assets/core-style-preview.png)
 
 ### Input
 
@@ -246,4 +250,3 @@ Free for personal and commercial use.
 ## Acknowledgements
 
 Built through iterative testing across multiple AI image generation systems.
-

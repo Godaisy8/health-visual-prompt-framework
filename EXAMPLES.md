@@ -6,6 +6,21 @@ The examples use placeholders only. Replace private brand details outside the op
 
 ---
 
+## Core Style Preview
+
+The same health education topic can be rendered through different visual styles.
+
+![Core Style Preview](examples/assets/core-style-preview.png)
+
+This preview shows how the framework separates:
+
+- Style 04｜Structured Infographic
+- Style 08｜Knowledge Card
+- Style 10｜Opinion Editorial
+- Style 11｜Viral Educational Comic
+
+---
+
 ## Example 1｜Structured Infographic
 
 ### Input
@@ -195,4 +210,3 @@ Reject outputs that contain:
 - fear-based imagery
 - unreadable text
 - private brand assets
-
