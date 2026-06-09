@@ -1,0 +1,150 @@
+version: "1.0"
+name: "Health Visual Style Library Lite"
+description: "Open 4-style prompt framework for health education visual generation."
+
+placeholders:
+  brand_name: "BrandName"
+  brand_logo: "BrandLogo"
+  brand_symbol: "BrandSymbol"
+  brand_slogan: "BrandSlogan"
+  search_keyword: "SearchKeyword"
+
+default_canvas:
+  social_vertical: "1080x1440"
+  article_cover: "900x500"
+
+required_disclaimer:
+  default: "This content is for educational reference and cannot replace medical diagnosis."
+
+global_rules:
+  tone:
+    - gentle
+    - professional
+    - trustworthy
+    - clear
+    - non-sensational
+    - health-education oriented
+  avoid:
+    - fear-based imagery
+    - cure guarantees
+    - diagnosis claims
+    - prescription instructions
+    - identifiable private brand assets
+    - real patient records
+    - fake logos
+    - platform logos
+
+styles:
+  - id: 4
+    name: "Structured Infographic"
+    use_cases:
+      - medical mechanism
+      - process explanation
+      - decision path
+      - comparison analysis
+      - timeline
+    visual_motifs:
+      - flowchart
+      - timeline
+      - modular cards
+      - icon system
+      - clear hierarchy
+    title_ratio: "25%-40%"
+    forbidden:
+      - emotion-led storytelling
+      - artistic whitespace as the main device
+      - unclear decorative diagrams
+    modifiers:
+      - paper_cut
+
+  - id: 8
+    name: "Knowledge Card"
+    use_cases:
+      - knowledge summary
+      - key point list
+      - saveable content
+      - beginner guide
+      - checklist
+    visual_motifs:
+      - cards
+      - list
+      - modular structure
+      - checklist
+    title_ratio: "30%-45%"
+    forbidden:
+      - emotion-led narrative
+      - photographic subject
+      - long unreadable paragraphs
+    modifiers:
+      - journal
+      - pixel_bead
+
+  - id: 10
+    name: "Opinion Editorial"
+    use_cases:
+      - long-form article cover
+      - industry observation
+      - special topic
+      - core viewpoint expression
+    visual_motifs:
+      - conceptual metaphor
+      - BrandSymbol
+      - editorial cover composition
+      - symbolic visual
+    title_ratio: "45%-60%"
+    forbidden:
+      - pure typography only
+      - cartoonization
+      - sticker feeling
+      - financial-media aesthetics
+      - fear-based imagery
+    modifiers:
+      - print_grain
+      - paper_cut
+
+  - id: 11
+    name: "Viral Educational Comic"
+    use_cases:
+      - cognitive reversal
+      - medical explanation
+      - patient education
+      - saveable social content
+      - shareable cover
+    visual_motifs:
+      - Q-style person
+      - dialogue box
+      - VS structure
+      - step breakdown
+      - comic explanation
+    title_ratio: "40%-55%"
+    forbidden:
+      - documentary photography
+      - literary editorial expression
+      - whitespace-led design
+      - fear-based imagery
+      - diagnosis claims
+    modifiers:
+      - pixel_bead
+
+modifiers:
+  journal:
+    elements:
+      - tape
+      - sticky notes
+      - handwritten annotations
+      - paper texture
+  pixel_bead:
+    elements:
+      - pixel bead icons
+      - pixel-like edges
+      - game-like micro details
+  paper_cut:
+    elements:
+      - layered paper
+      - shadow depth
+      - cut-paper dimensionality
+  print_grain:
+    elements:
+      - film grain
+      - paper texture
+      - magazine print feeling

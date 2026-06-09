@@ -1,0 +1,15 @@
+.DS_Store
+Thumbs.db
+
+# Local-only private brand layer
+private/*.local.*
+private/brand-layer.local.yaml
+private/logo/
+private/symbols/
+private/colors/
+private/examples-private/
+
+# Generated outputs
+outputs/
+dist/
+
